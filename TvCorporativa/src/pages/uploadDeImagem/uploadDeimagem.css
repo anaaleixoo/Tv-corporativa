@@ -1,0 +1,166 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+
+body {
+  background-color: #d9d9d9;
+  color: #333;
+}
+
+.header {
+  background: linear-gradient(to right, #0b1d6e, #ff6a00);
+  height: 70px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  color: white;
+}
+
+.upload-container {
+  width: 90%;
+  max-width: 900px;
+  margin: 60px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+
+label {
+  color: #b14b00;
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: 6px;
+  display: block;
+}
+
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+
+.field {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+input[type="text"],
+input[type="date"],
+select,
+textarea {
+  background-color: #fff;
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+  padding: 12px 14px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="date"]:focus,
+select:focus,
+textarea:focus {
+  box-shadow: 0px 0px 6px rgba(177, 75, 0, 0.4);
+}
+
+
+.upload-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #fff;
+  border-radius: 6px;
+  padding: 12px 16px;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.upload-box span {
+  color: #555;
+  font-size: 14px;
+}
+
+
+.upload-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: #0b1d6e;
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+}
+
+.upload-btn:hover {
+  background-color: #132b99;
+}
+
+
+textarea {
+  resize: none;
+  height: 120px;
+}
+
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  margin-top: -60px;
+}
+
+button {
+  background-color: #0b1d6e;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 22px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #162ba3;
+}
+
+
+button.cancelar {
+  background-color: #2b4b9a;
+}
+
+button.cancelar:hover {
+  background-color: #4a6fe3;
+}
+
+
+@media (max-width: 768px) {
+  .row {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .buttons {
+    align-items: center;
+    margin-top: 20px;
+  }
+}

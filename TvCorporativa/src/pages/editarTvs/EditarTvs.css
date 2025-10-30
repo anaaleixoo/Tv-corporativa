@@ -1,0 +1,109 @@
+.editarTvs-container {
+  background-color: #f2f2f2;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.editarTvs-main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 60px;
+}
+
+
+.conteudo-lado-a-lado {
+  display: flex;
+  align-items: flex-start;
+  gap: 100px;
+}
+
+.card-principal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.img-principal {
+  width: 300px;
+  height: 300px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+
+.img-container {
+  position: relative;
+  display: inline-block;
+}
+
+.icones-sobrepostos {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  display: flex;
+  gap: 8px;
+}
+
+.icone {
+  color: #ffffff;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.icone:hover {
+  transform: scale(1.2);
+}
+
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 156px);
+  grid-gap: 40px 40px;
+  justify-content: center;
+}
+
+.card-tvs {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-img {
+  width: 156px;
+  height: 156px;
+  border-radius: 10px;
+  display: block;
+  object-fit: cover;
+}
+
+
+.footer-vortek {
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  left: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.voltar {
+  color: #001b70;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.voltar:hover {
+  transform: scale(1.1);
+}
+
+.logo-vortek {
+  width: 150px;
+  height: auto;
+}
